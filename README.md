@@ -1,4 +1,4 @@
-##  THAT'S NOT MY CAT
+##  THAT IS NOT MY CAT
 
 **`Software Development · Web Development · Machine Learning / AI`**
 
