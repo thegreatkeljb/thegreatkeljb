@@ -1,12 +1,12 @@
-## Yo! 
+##  
 
-**`Software Development · Data Science · Machine Learning / AI`**
+**`Software Development · Web Development · Machine Learning / AI`**
 
-I'm Michael, a CS graduate and software engineer based in the Philippines 🇵🇭
+So basically I am an engineer, I build tech stuff.
 
 ---
 
-### Technologies I Use
+### The stuff I am proficient at:
 
 <img align="left" alt="Python" width="30px" style="padding:8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
 <img align="left" alt="JavaScript" width="30px" style="padding:8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
