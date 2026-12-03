@@ -2,11 +2,11 @@
 
 **`Software Development · Web Development · Machine Learning / AI`**
 
-So basically I am an engineer, I build tech stuff.
+I am an engineer, I build tech stuff.
 
 ---
 
-### The stuff I am proficient at:
+### Stuff I am proficient at:
 
 <img align="left" alt="Python" width="30px" style="padding:8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
 <img align="left" alt="JavaScript" width="30px" style="padding:8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
